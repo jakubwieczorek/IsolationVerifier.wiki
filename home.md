@@ -41,5 +41,5 @@ LED Clock project is copyright to CERN under the [MIT License](https://opensourc
 
 [hardware_wiki]: (Hardware)
 [microcontroller_wiki]: (Microcontroller)
-[opc_wiki]: (Raspberry part)
+[opc_wiki]: (Raspberry-OPC-UA-Server)
 [scada_wiki]: (SCADA)
