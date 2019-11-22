@@ -39,7 +39,7 @@ Don't hesitate to send me an email on jakub.wieczorek0101@gmail.com or jakub.luk
 ## Copyright and license
 LED Clock project is copyright to CERN under the [MIT License](https://opensource.org/licenses/MIT).
 
-[hardware_wiki]: (Hardware)
-[microcontroller_wiki]: (Microcontroller)
-[opc_wiki]: (Raspberry-OPC-UA-Server)
-[scada_wiki]: (SCADA)
+[hardware_wiki]: Hardware
+[microcontroller_wiki]: Microcontroller
+[opc_wiki]: Raspberry-OPC-UA-Server
+[scada_wiki]: SCADA
