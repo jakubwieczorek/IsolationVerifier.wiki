@@ -13,4 +13,4 @@ for example:
 
 Subsequently message with prepared value and mean is sent through UART with the help of second DMA channel. 
 
-Explained logic is performed every second. For more details, check out a code itself, it is well documented and quite self-descriptive. 
+Explained logic is performed every second. For more details, check out a code itself, or have a look at a microcontroller/dox directory. 
