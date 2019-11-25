@@ -34,6 +34,15 @@ elements and cables will be present. Intelligent systems like microcontroller wi
 be localised in the service cavern, where area is radiation free and connected through
 long cables with voltage divider in the CMS detector.
 
+## Requirements
+1.  A set of needles
+2.  A few wires
+3.  22MΩ resistor
+4.  STM32F103RBT6 Nucelo Board
+5.  Mini-USB 
+6.  Raspberry PI 4, but should also work with 3+
+7.  Wincc OA SCADA from Siemens
+
 ## Questions or need help?
 Don't hesitate to send me an email on jakub.wieczorek0101@gmail.com or jakub.lukasz.wieczorek@cern.ch.
 
