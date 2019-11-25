@@ -2,16 +2,16 @@
 Welcome to Isolation Verifier wiki!
 
 ## Table of contents
-Isolation Verifier project consist of a few connected subprojects:
+Isolation Verifier project consist of a few connected sub-projects:
 
 | **Hardware and Electronics**     | **Microcontroller**     | **Raspberry OPC UA Server**           | **WinccOA SCADA** |
 |-------------------------------------|-------------------------------|-----------------------------------|-----------------------------------|
-| Primitive sensor consicts of a set of needles and high valued resistors as a voltage divider, located directly in the area of cooling pipes. For more information check [Hardware][hardware_wiki].| STM32 project written in HAL library, where voltage divider is connected with ADC, converted and sent through UART to Raspberry PI. For more information check [Microcontroller][microcontroller_wiki].|  OPC UA server written in Python3, which consumes data from STM32 through UART, deployed in Docker Ubuntu image, which is running on Raspberry PI 4. Image is configured by docker-compose software. For more information check [Raspberry OPC UA Server][opc_wiki]. | SCADA, front-end part of a system as OPC UA client written in WinccOA Siemense technology and CERN JCOP framework as a component. Compatibile with WinccOA 3.16. For more information check [SCADA][scada_wiki]. |
+| Primitive sensor consists of a set of needles and high valued resistors as a voltage divider, located directly in the area of cooling pipes. For more information check [Hardware][hardware_wiki].| STM32 project written in HAL library, where voltage divider is connected with ADC, converted and sent through UART to Raspberry PI. For more information check [Microcontroller][microcontroller_wiki].|  OPC UA server written in Python3, which consumes data from STM32 through UART, deployed in Docker Ubuntu image, which is running on Raspberry PI 4. Image is configured by docker-compose software. For more information check [Raspberry OPC UA Server][opc_wiki]. | SCADA, front-end part of a system as OPC UA client written in WinccOA Siemens technology and CERN JCOP framework as a component. Compatibile with WinccOA 3.16. For more information check [SCADA][scada_wiki]. |
 
 ## About 
 The main point of the project is to construct a non-intrusive reliable system
 which will detect if **Armaflex** isolation is damaged or not using no-digital
-sensors, because of radiation presence in the detector visinity.
+sensors, because of radiation presence in the detector vicinity.
 
 ## Introduction
 The **CMS** **Preshower** detector is cooled down by **C6F14** liquid. 
@@ -22,7 +22,7 @@ between isolation material and pipe and because of the temperature difference in
 itself, water condensates on the pipe's surface and gets inside Armaflex through small holes where isolation 
 was damaged. That situation causes energy dissipation and the cooling system no longer cools down only 
 the detector, but also condensed water and ice in the isolation and on the pipe. Due to a radiation presence, it is impossible to
-install a proper dew point or water sensor, thus it was decided to utilise and invent no-digital sensors, which will
+install a proper dew point or water sensor, thus it was decided to utilize and invent no-digital sensors, which will
 be fully radiation resistant.
 
 The idea is to use a set of needles with high valued resistors as a 
